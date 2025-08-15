@@ -1,0 +1,4 @@
+# requirements.txt
+# (optional) add packages later if you want XML reports or coverage
+# xmlrunner
+# coverage

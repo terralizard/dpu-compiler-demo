@@ -1,0 +1,13 @@
+[
+  {
+    "name": "drop_vlan_200",
+    "match": { "vlan": "200" },
+    "action": "drop"
+  },
+  {
+    "name": "fwd_web",
+    "match": { "proto": "TCP", "dst_port": 80 },
+    "action": "forward",
+    "out_port": 3
+  }
+]
